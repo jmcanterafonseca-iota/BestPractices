@@ -30,7 +30,10 @@ DSP, it's used to indicate the wire protocol (`HttpData` in this case) as well a
 ```json
 {
   "@context": [
-    "https://w3id.org/dspace/2025/1/context.json"
+    "https://w3id.org/dspace/2025/1/context.jsonld",
+    {
+      "example": "https://dsp-profiles.example.org/"
+    }
   ],
   "@id": "urn:uuid:3afeadd8-ed2d-569e-d634-8394a8836d57",
   "@type": "Catalog",
@@ -42,7 +45,7 @@ DSP, it's used to indicate the wire protocol (`HttpData` in this case) as well a
       "distribution": [
         {
           "@type": "Distribution",
-          "format": "example:HTTP_PULL",
+          "format": "example:HttpData-PULL",
           "accessService": "urn:uuid:4aa2dcc8-4d2d-569e-d634-8394a8834d77"
         }
       ]
@@ -67,12 +70,15 @@ It includes the property `format` that the Consumer replays directly from the ap
 ```json
 {
   "@context": [
-    "https://w3id.org/dspace/2025/1/context.json"
+    "https://w3id.org/dspace/2025/1/context.jsonld",
+    {
+      "example": "https://dsp-profiles.example.org/"
+    }
   ],
   "@type": "TransferRequestMessage",
   "consumerPid": "urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833",
   "agreementId": "urn:uuid:e8dc8655-44c2-46ef-b701-4cffdc2faa44",
-  "format": "example:HTTP_PULL",
+  "format": "example:HttpData-PULL",
   "callbackAddress": "https://example.com/callback"
 }
 ```
@@ -83,8 +89,8 @@ Depending on the [Transfer Process Type](https://eclipse-dataspace-protocol-base
 either the `TransferRequestMessage` (in case of push) or the `TransferStartMessage` (in case of pull) contain a
 `dataAddress` property holding a `DataAddress` object. This object has an `endpointType` property that is filled by the
 sender with the type of endpoint. It determines the set of required and optional `name`s in the `endpointProperties`
-array. For a pull transfer, the permissible `dataAddress` property should be populated based on the advertised `format` 
-for the Dataset. 
+array. For a pull transfer, the permissible `dataAddress` property should be populated based on the advertised
+`format` for the Dataset.
 
 ```json
 {

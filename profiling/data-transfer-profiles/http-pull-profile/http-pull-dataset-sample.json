@@ -1,6 +1,9 @@
 {
   "@context": [
-    "https://w3id.org/dspace/2025/1/context.json"
+    "https://w3id.org/dspace/2025/1/context.jsonld",
+    {
+      "example": "https://dsp-profiles.example.org/"
+    }
   ],
   "@id": "urn:uuid:3afeadd8-ed2d-569e-d634-8394a8836d57",
   "@type": "Dataset",
@@ -26,7 +29,7 @@
   "distribution": [
     {
       "@type": "Distribution",
-      "format": "HttpData-PULL",
+      "format": "example:HttpData-PULL",
       "accessService": {
         "@id": "urn:uuid:4aa2dcc8-4d2d-569e-d634-8394a8834d77",
         "@type": "DataService",
@@ -35,7 +38,7 @@
     },
     {
       "@type": "Distribution",
-      "format": "HttpData-PUSH",
+      "format": "example:HttpData-PUSH",
       "accessService": {
         "@id": "urn:uuid:4aa2dcc8-4d2d-569e-d634-8394a8834d77",
         "@type": "DataService",
