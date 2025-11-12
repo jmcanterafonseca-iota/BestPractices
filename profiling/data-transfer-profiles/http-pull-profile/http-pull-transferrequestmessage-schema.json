@@ -24,7 +24,7 @@
         },
         "format": {
           "type": "string",
-          "const": "example:HTTP_PULL"
+          "const": "example:HttpData-PULL"
         },
         "callbackAddress": {
           "type": "string"

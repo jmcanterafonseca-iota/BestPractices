@@ -50,7 +50,7 @@
       "type": "object",
       "properties": {
         "format": {
-          "const": "HttpData-PULL"
+          "const": "example:HttpData-PULL"
         }
       },
       "required": [
