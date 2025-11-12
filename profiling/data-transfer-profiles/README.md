@@ -11,7 +11,7 @@
   * [Filtering](#filtering)
 <!-- TOC -->
 
-## Data Transfer Protocol
+## Data Transfer Protocol 
 
 To cover the data transfer, a Dataspace must agree on a predefined set of transport protocols and define how they are
 signalled in the relevant DSP messages. For each transport protocol, the following properties should be considered when
