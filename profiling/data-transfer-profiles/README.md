@@ -30,10 +30,7 @@ DSP, it's used to indicate the wire protocol (`HttpData` in this case) as well a
 ```json
 {
   "@context": [
-    "https://w3id.org/dspace/2025/1/context.jsonld",
-    {
-      "example": "https://dsp-profiles.example.org/"
-    }
+    "https://w3id.org/dspace/2025/1/context.jsonld"
   ],
   "@id": "urn:uuid:3afeadd8-ed2d-569e-d634-8394a8836d57",
   "@type": "Catalog",
@@ -70,10 +67,7 @@ It includes the property `format` that the Consumer replays directly from the ap
 ```json
 {
   "@context": [
-    "https://w3id.org/dspace/2025/1/context.jsonld",
-    {
-      "example": "https://dsp-profiles.example.org/"
-    }
+    "https://w3id.org/dspace/2025/1/context.jsonld"
   ],
   "@type": "TransferRequestMessage",
   "consumerPid": "urn:uuid:32541fe6-c580-409e-85a8-8a9a32fbe833",
